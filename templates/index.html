@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>text to quiz</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='text_input.css') }}"> 
+</head>
+<body>
+    <h1>text to quiz</h1>
+    <form method="POST">
+        <input type="text" placeholder="Enter file name" name="file_name" class="text-box">
+        <textarea name="num1" placeholder="Enter your notes" rows="50" cols="100" required> 
+        </textarea>
+        
+        <button type="submit">Generate quiz</button>
+    </form>
+
+    
+
+  
+    
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>text to quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='start_page_ui.css') }}">
+</head>
+<body>
+    <h1>Chose what you want to do</h1>
+    <center>
+    <form method="POST">
+        <button type="submit" name="choice" value="new_notes">create new notes</button><br><br>
+        <button type="submit" name="choice" value="exist_notes">generate quiz from existing notes</button><br><br>
+        <button type="submit" name="choice" value="delete_notes">delete existing notes </button><br><br>
+        
+
+    </form>
+    </center>
+</body>
+</html>
